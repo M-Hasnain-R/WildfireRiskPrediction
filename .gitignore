@@ -1,0 +1,23 @@
+# Secrets and environment
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated raw data
+# Remove these ignore rules only if you intentionally want to version large CSVs.
+data/raw/*.csv
+
+# Generated processed data and model artifacts
+# Needed locally for the dashboard; include them separately in a runnable submission ZIP.
+data/processed/*.csv
+models/*.pkl
+models/*.joblib
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
