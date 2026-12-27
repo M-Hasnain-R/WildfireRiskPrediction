@@ -1,3 +1,4 @@
+
 # Secrets and environment
 .env
 .venv/
@@ -8,14 +9,16 @@ __pycache__/
 *.py[cod]
 
 # Generated raw data
-# Remove these ignore rules only if you intentionally want to version large CSVs.
 data/raw/*.csv
 
 # Generated processed data and model artifacts
-# Needed locally for the dashboard; include them separately in a runnable submission ZIP.
 data/processed/*.csv
+!data/processed/fire_weather_dataset_2023_2025.csv
+!data/processed/selected_grid_cells.csv
+
 models/*.pkl
 models/*.joblib
+!models/wildfire_risk_model.joblib
 
 # Editor / OS files
 .vscode/
