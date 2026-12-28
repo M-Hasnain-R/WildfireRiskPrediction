@@ -1,5 +1,4 @@
-"""Small connection test for NASA FIRMS and Open-Meteo.
-
+"""Small connection test for NASA FIRMS and Open-Meteo
 Run this before downloading the full 2023-2025 dataset.
 """
 
