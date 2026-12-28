@@ -250,7 +250,8 @@ def main() -> int:
     print(f"Scoring: {SCORING}")
     print(f"Candidate combinations: {candidate_count}")
     print(f"Total fits: {cv_fit_count} CV fits + 1 best-estimator refit = {total_search_fits}")
-
+    # GridSearchCV tries each parameter combination with cross-validation
+    # and keeps the one with the best F1 score.
     search = GridSearchCV(
         estimator=pipeline,
         param_grid=PARAM_GRID,
