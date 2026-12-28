@@ -243,3 +243,13 @@ Dashboard sections:
 
 - The data is imbalanced, so F1 and recall matter more than accuracy alone.
 - The 2025 data is kept separate to test the model on an unseen year.
+- Group Project — Programming for AI, 3rd Semester Group Name : "SyNtaX_ErRor"
+👥 Team Members
+Group Project — Programming for AI, 3rd Semester Group Name : "SyNtaX_ErRor"
+
+Member 1: [Muhammad Hasnain Raza (2025-AI-417)]
+Member 2: [Urooj Iftikhar (2025-AI-386)]
+Member 3: [Amrat Zaib (2025-AI-378)]
+Member 4: [Muhammad Arslan Razzaq (2025-AI-389)]
+
+
