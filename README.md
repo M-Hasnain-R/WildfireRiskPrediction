@@ -239,3 +239,7 @@ Dashboard sections:
 - For a runnable offline submission ZIP, include `data/processed/selected_grid_cells.csv`, `data/processed/fire_weather_dataset_2023_2025.csv`, and the complete `models/` folder. Add raw CSVs only if the instructor requests them.
 - The saved model can be large; check the course submission size limit.
 - Make and push your own meaningful Git commits from your GitHub account if the course rubric requires commit evidence.
+## 12. Model notes
+
+- The data is imbalanced, so F1 and recall matter more than accuracy alone.
+- The 2025 data is kept separate to test the model on an unseen year.
